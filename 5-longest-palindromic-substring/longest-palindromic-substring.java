@@ -14,11 +14,9 @@ class Solution {
     public String longestPalindrome(String s) {
       int len=0;
       String res="";
-    //   if(s.length()==1){
-    //     return s;
-    //   }
+  
       for(int i=0;i<s.length();i++){
-        for(int j=i+1;j<=s.length();j++){
+        for(int j=i+1+len;j<=s.length();j++){
             String sub=s.substring(i,j);
             if(isPalin(sub)){
                 if(sub.length()>len){
