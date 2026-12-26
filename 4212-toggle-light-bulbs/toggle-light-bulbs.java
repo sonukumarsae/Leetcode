@@ -14,9 +14,7 @@ class Solution {
            }
 
         }
-        if(list.size()==0){
-            return list;
-        }
+     
         Collections.sort(list);
         return list;
     }
